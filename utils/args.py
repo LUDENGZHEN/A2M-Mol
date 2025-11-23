@@ -48,10 +48,8 @@ class ArgsInit(object):
                             help='the number of layers of mlp in conv')
         parser.add_argument('--hidden_channels', type=int, default=256,
                             help='the dimension of embeddings of nodes and edges')
-        # 这里改了
         parser.add_argument('--block', default='res+', type=str,
                             help='graph backbone block type {res+, res, dense, plain}')
-        # 这里改了
         parser.add_argument('--conv', type=str, default='gen',
                             help='the type of GCNs')
         parser.add_argument('--gcn_aggr', type=str, default='max',

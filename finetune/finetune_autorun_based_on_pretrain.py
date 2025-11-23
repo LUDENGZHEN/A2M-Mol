@@ -327,7 +327,7 @@ def finetune(params, gpu_id):
     # Loading pre-trained models
     if True:
         args.model_load_path = checkpoint_path
-        logging.info("Used Parameter from: " + str(args.model_load_path))   # 已测试
+        logging.info("Used Parameter from: " + str(args.model_load_path))  
         checkpoint = torch.load(args.model_load_path)
         load_matching_parameters(model, checkpoint['model_state_dict'])
         # model.load_state_dict(checkpoint['model_state_dict'])

@@ -8,7 +8,6 @@ if parent_dir not in sys.path:
 import torch
 from torch_geometric.data import DataLoader
 import torch.optim as optim
-from model.model_deepergcn_mask import DeeperGCN
 from tqdm import tqdm
 import numpy as np
 import pandas as pd
@@ -28,7 +27,6 @@ from functools import partial
 from torch_geometric.nn import global_add_pool, global_mean_pool, global_max_pool
 from rdkit import Chem, DataStructs
 import torch.linalg as linalg
-import sys
 from torch.linalg import norm
 import copy
 from collections import OrderedDict
